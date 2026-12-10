@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="STL_stackHW/STL_stackHW.vcxproj" />
+  <Project Path="STL_stackHW/STL_stackHW.vcxproj" Id="14e62ee3-e07b-42d2-90b9-172f08c6d6d2" />
 </Solution>

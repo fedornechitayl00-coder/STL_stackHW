@@ -17,6 +17,10 @@ public:
 		}
 	}
 
+	int size()const {
+		return currentSizeArray;
+	}
+
 	bool isEmpty()const {
 		return (currentSizeArray == 0);
 	}
@@ -28,14 +32,15 @@ public:
 		}
 	}
 
-	T top()const {
+	const T& top()const {
 		if (isEmpty()) throw "Stack is empty";
 		else return stackArray[currentSizeArray - 1];
 	}
 
-	void show() {
-		for (const auto& item : stackArray) {
-			cout << item;
+	void show()const {
+		for (int i = 0; i < currentSizeArray; ++i) {
+			cout << stackArray[i] << " ";
  		}
+		cout << std::endl;
 	}
 };
