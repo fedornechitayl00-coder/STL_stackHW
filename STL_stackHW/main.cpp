@@ -52,14 +52,27 @@ int main() {
 		cout << "\n\033[34m 1 * 2 + 3\n:\033[33mmaking postfix:\033[36m\n" << makePolishMathString("1 * 2 + 3") << std::endl;
 		cout << "\n\033[34m (1 + 2) * 3\n:\033[33mmaking postfix:\033[36m\n" << makePolishMathString("(1 + 2) * 3") << std::endl;*/
 
-	WebBrowser browser;
-	browser.visit("https://example1.com");
-	browser.visit("https://example2.com");
-	browser.visit("https://example3.com");
+	//WebBrowser browser;
+	//browser.visit("https://example1.com");
+	//browser.visit("https://example2.com");
+	//browser.visit("https://example3.com");
 
-	std::cout << "from:" << browser.currentURL() << "back at:" << browser.back();
-	std::cout << "from:" << browser.currentURL() << "forward to:" << browser.forward();
+	//std::cout << "\033[0mfrom:\t\t" << browser.currentURL() << "\033[36m\nback at:\t" << browser.back();
+	//std::cout << "\n\n\033[0mfrom:\t\t" << browser.currentURL() << "\n\033[33mforward to:\t" << browser.forward();
 
+	//browser.visit("https://example4.com");
+	//browser.visit("https://example5.com");
+	//browser.visit("https://example6.com");
+	//browser.visit("https://example7.com");
+	//browser.visit("https://example8.com");
+	//browser.visit("https://example9.com");
+	//browser.visit("https://example10.com");
+	//browser.visit("https://example11.com");
+
+	//std::cout << "\n\n\033[0mfrom:\t\t" << browser.currentURL() << "\n\033[36mback at:\t" << browser.back();
+	//std::cout << "\n\n\033[0mfrom:\t\t" << browser.currentURL() << "\n\033[36mback at:\t" << browser.back();
+	//std::cout << "\n\n\033[0mfrom:\t\t" << browser.currentURL() << "\n\033[36mback at:\t" << browser.back();
+	//std::cout << "\n\n\033[0mfrom:\t\t" << browser.currentURL() << "\n\033[33mforward to:\t" << browser.forward() << "\033[0m";
 
 	return 0;
 }
